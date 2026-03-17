@@ -128,7 +128,7 @@ export interface WCWalletOptions {
   /**
    * Expiry for WalletConnect signing requests, in seconds.
    * Must be between 300 (5 minutes) and 604800 (7 days).
-   * @see https://specs.walletconnect.com/2.0/specs/clients/sign/rpc-methods#expiry-validation-1
+   * @see https://specs.walletconnect.com/2.0/specs/clients/sign/rpc-methods#expiry-validation
    */
   requestExpiry?: number;
 }
