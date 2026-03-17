@@ -171,7 +171,7 @@ export class WCSolanaWallet extends SolanaWallet implements IWCCommon {
       const result = await this.provider.request({
         method: 'solana_signIn',
         params: { data }
-      }, undefined, this.wcWallet?.options?.requestExpiry) as { address: string; signature: Uint8Array; signedMessage: Uint8Array };
+      }) as { address: string; signature: Uint8Array; signedMessage: Uint8Array };
       return result;
     } catch (error) {
       console.log('sign in error:', error);
