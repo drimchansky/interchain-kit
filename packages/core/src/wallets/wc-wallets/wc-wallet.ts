@@ -41,7 +41,7 @@ export class WCWallet extends MultiChainWallet {
     this.accountToRestore = account;
   }
 
-  constructor(option?: Wallet, walletConnectOption?: SignClientTypes.Options, options?: WCWalletOptions) {
+  constructor(option?: Wallet, walletConnectOption?: SignClientTypes.Options, wcWalletOptions?: WCWalletOptions) {
     const defaultWalletConnectOption: Wallet = {
       name: 'WalletConnect',
       prettyName: 'Wallet Connect',
@@ -52,7 +52,7 @@ export class WCWallet extends MultiChainWallet {
     super({ ...defaultWalletConnectOption, ...option });
 
     this.walletConnectOption = walletConnectOption;
-    this.options = options;
+    this.options = wcWalletOptions;
   }
 
   async init(): Promise<void> {
