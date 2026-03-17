@@ -124,6 +124,10 @@ export interface SignOptions {
   readonly disableBalanceCheck?: boolean;
 }
 
+export interface WCWalletOptions {
+  requestExpiry?: number;
+}
+
 export type Algo = 'secp256k1' | 'eth_secp256k1';
 export interface AccountData {
   /** A printable address (typically bech32 encoded) */
